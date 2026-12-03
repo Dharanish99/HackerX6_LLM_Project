@@ -1,4 +1,7 @@
 # HackerX6_LLM_Project
+
+[**Placement and demo guide**](docs/PLACEMENT_GUIDE.md)
+
 The Three's Company's First LLM project Lead by Suganth V !!
 
 ## 🚀RAG - Document Q&A System
@@ -27,4 +30,3 @@ It allows users to **upload documents** (PDFs, text, etc.) and then query them w
 - **Uvicorn** for ASGI server  
 
 ---
-
